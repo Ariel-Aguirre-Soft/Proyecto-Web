@@ -1,0 +1,37 @@
+main{
+ background-color: #ffab6f2d;
+ height: 100vh;  
+}
+main h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.screenLogo{
+  width: 100px; /* ajusta el tamaño */
+  height: auto; /* mantiene la proporción */
+  border-radius: 8px; /* opcional, bordes redondeados */
+}
+.screenB{
+    padding: 200px 0px 0px 0px;
+    display: flex;
+    flex-direction: column; /* importante: apila elementos verticalmente */
+    align-items: center;    /* centra horizontalmente */
+    text-align: center;
+}
+.btn-entrar {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  background-color: #000;        /* color de fondo del botón */
+  color: #fff;                   /* color del texto */
+  text-decoration: none;         /* sin subrayado */
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 25px;           /* bordes redondeados */
+  transition: background-color 0.3s, transform 0.3s;
+  cursor: pointer;
+}
+
+.btn-entrar:hover {
+  background-color: #444;        /* color cuando pasas el mouse */
+  transform: scale(1.05);        /* pequeño efecto de aumento */
+}

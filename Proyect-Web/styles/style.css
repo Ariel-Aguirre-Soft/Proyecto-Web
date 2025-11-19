@@ -1,0 +1,63 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  align-items: center; /* centra verticalmente */
+  justify-content: space-between; /* separa logo y menú */
+  /*padding: 10px 20px;*/
+  background-color: #ffab6f;
+  height: 15vh;
+}
+
+.logoP{
+    width: 20%;
+    margin: 0;
+        
+}
+.imgLogo {
+  width: 80px; /* ajusta el tamaño */
+  height: auto; /* mantiene la proporción */
+  border-radius: 8px; /* opcional, bordes redondeados */
+}
+.tituloP{
+    color: brown;
+}
+.menuP{/*nav*/    
+    width: 80%;
+    
+}
+.menuP ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;/* coloca los elementos en línea */
+    gap: 20px; /*espacios entre elementos*/
+}
+.menuP li{
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.menuP a{
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s;
+}
+.menuP a:hover{
+    color: blue;
+}
+main{
+    background-color: #ffe1a1;
+    height: 70vh;  
+}
+.cuerpoP{
+    background-color: blueviolet;
+}
+footer{
+    height: 15vh;
+    background-color: #fff4c7;
+}
+
